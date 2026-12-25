@@ -1,9 +1,10 @@
 {
-  "version": "1.15.0",
+  "version": "1.17.0",
   "date": "25 December 2026",
   "notes": [
-    "Builds show what their measured damage bonuses come to on each weapon, and which ones are wasted.",
-    "The builder no longer spends mods or artifact slots on a Surge bonus your exotic already gives.",
-    "Arsenal details show Bungie's latest change to a weapon, and open light.gg."
+    "Cleaner pages: the tools up front, the evidence behind one button.",
+    "Bungie's own announcements now count as evidence for every build, and gear that Bungie turns off in PvE is not suggested.",
+    "The app learns which weapons you usually wear and uses that for close calls. You can switch it off.",
+    "The slowest armour search now finishes in a moment."
   ]
 }

@@ -1,10 +1,11 @@
 {
-  "version": "1.17.0",
+  "version": "1.18.1",
   "date": "25 December 2026",
   "notes": [
-    "Cleaner pages: the tools up front, the evidence behind one button.",
-    "Bungie's own announcements now count as evidence for every build, and gear that Bungie turns off in PvE is not suggested.",
-    "The app learns which weapons you usually wear and uses that for close calls. You can switch it off.",
-    "The slowest armour search now finishes in a moment."
+    "The app looks for combinations of its own again, each with a way to test it, under Worth trying.",
+    "Evidence now decides which builds come first. A build that no longer works is set aside with the reason.",
+    "It says when two parts were never tested together.",
+    "A damaged saved file is set aside and the app still opens. When Bungie sends no items, or leaves out your vault, what was saved stays.",
+    "Build names show in full at every window size."
   ]
 }
